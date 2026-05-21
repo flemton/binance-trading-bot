@@ -1,0 +1,10 @@
+{
+  "liveSpentUsdt": 5,
+  "executionMode": "manual",
+  "autoIntervalSeconds": 300,
+  "account": {
+    "startingEquity": 10,
+    "baselineEquity": 10,
+    "lockedProfit": 0
+  }
+}
